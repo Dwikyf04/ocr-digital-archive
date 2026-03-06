@@ -1,0 +1,15 @@
+# Python / Backend
+__pycache__/
+*.pyc
+.env
+venv/
+env/
+
+# Database & File Fisik (Jangan upload data testing)
+database_arsip.db
+koleksi_gambar/
+
+# React / Frontend
+frontend-arsip/node_modules/
+frontend-arsip/dist/
+.DS_Store
