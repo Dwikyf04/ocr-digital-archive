@@ -2,7 +2,7 @@
 
 Sebuah aplikasi Full-Stack AI untuk mendigitalkan dokumen fisik menjadi data teks yang dapat dicari dengan cepat. Dibangun menggunakan **FastAPI**, **React (Vite & Tailwind CSS)**, dan **Tesseract OCR**.
 
-## ✨ Fitur Utama
+## Fitur Utama
 
 - **Ekstraksi Teks Otomatis (OCR):** Mengubah gambar dokumen (JPG/PNG) menjadi teks digital.
 - **Pencarian Kilat (Search Engine):** Mencari dokumen lama hanya dengan mengetikkan kata kunci yang ada di dalam gambar.
